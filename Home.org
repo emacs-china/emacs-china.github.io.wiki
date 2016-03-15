@@ -1,1 +1,5 @@
 欢迎来到 emacs 中文 wiki!
+
+* 部分支持 org-mode 的格式
+
+不过还是在 emacs 里编辑好一些
